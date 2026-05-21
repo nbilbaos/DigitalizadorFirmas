@@ -1,0 +1,27 @@
+# --- RUST & CARGO ---
+/target
+Cargo.mutated
+
+# --- IDEs & EDITORES ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.elasticbeanstalk/
+
+# --- ARCHIVOS DEL SISTEMA ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- TEMPORALES & BACKUPS ---
+*.bak
+*.tmp
+*.log
